@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\MINEDUCYT\\Desktop\\ArquillerPeliculas_20070401\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FDF6B313-AA43-47AF-A761-26D31D69FB7D}|ArquillerPeliculas_20070401\\ArquillerPeliculas_20070401.csproj|c:\\users\\mineducyt\\desktop\\arquillerpeliculas_20070401\\arquillerpeliculas_20070401\\peliculas.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{FDF6B313-AA43-47AF-A761-26D31D69FB7D}|ArquillerPeliculas_20070401\\ArquillerPeliculas_20070401.csproj|solutionrelative:arquillerpeliculas_20070401\\peliculas.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDF6B313-AA43-47AF-A761-26D31D69FB7D}|ArquillerPeliculas_20070401\\ArquillerPeliculas_20070401.csproj|c:\\users\\mineducyt\\desktop\\arquillerpeliculas_20070401\\arquillerpeliculas_20070401\\peliculas.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDF6B313-AA43-47AF-A761-26D31D69FB7D}|ArquillerPeliculas_20070401\\ArquillerPeliculas_20070401.csproj|solutionrelative:arquillerpeliculas_20070401\\peliculas.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Peliculas.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\MINEDUCYT\\Desktop\\ArquillerPeliculas_20070401\\ArquillerPeliculas_20070401\\Peliculas.aspx.cs",
+              "RelativeDocumentMoniker": "ArquillerPeliculas_20070401\\Peliculas.aspx.cs",
+              "ToolTip": "C:\\Users\\MINEDUCYT\\Desktop\\ArquillerPeliculas_20070401\\ArquillerPeliculas_20070401\\Peliculas.aspx.cs",
+              "RelativeToolTip": "ArquillerPeliculas_20070401\\Peliculas.aspx.cs",
+              "ViewState": "AgIAAHwAAAAAAAAAAAAkwIYAAABiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T05:44:58.811Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Peliculas.aspx",
+              "DocumentMoniker": "C:\\Users\\MINEDUCYT\\Desktop\\ArquillerPeliculas_20070401\\ArquillerPeliculas_20070401\\Peliculas.aspx",
+              "RelativeDocumentMoniker": "ArquillerPeliculas_20070401\\Peliculas.aspx",
+              "ToolTip": "C:\\Users\\MINEDUCYT\\Desktop\\ArquillerPeliculas_20070401\\ArquillerPeliculas_20070401\\Peliculas.aspx",
+              "RelativeToolTip": "ArquillerPeliculas_20070401\\Peliculas.aspx",
+              "LogicalView": "7651a702-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-05-24T05:36:59.001Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
